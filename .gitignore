@@ -1,0 +1,14 @@
+amr2.0/
+amr3.0/
+AMRBART/
+amrlib/
+ancast/
+BiBL/
+smatch/
+smatch++/
+spring/
+structadapt/
+structbart/
+check-openai.py
+jobs/check-avail-API.py
+.env

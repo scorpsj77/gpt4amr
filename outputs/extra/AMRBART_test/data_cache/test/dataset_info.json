@@ -1,0 +1,65 @@
+{
+  "builder_name": "data",
+  "citation": "",
+  "config_name": "default",
+  "dataset_size": 987630,
+  "description": "\n\nThere are three features:\n  - src: text.\n  - tgt: Linearized AMR.\n",
+  "download_checksums": {},
+  "download_size": 0,
+  "features": {
+    "input_ids": {
+      "feature": {
+        "dtype": "int32",
+        "id": null,
+        "_type": "Value"
+      },
+      "length": -1,
+      "id": null,
+      "_type": "Sequence"
+    },
+    "labels": {
+      "feature": {
+        "dtype": "int64",
+        "id": null,
+        "_type": "Value"
+      },
+      "length": -1,
+      "id": null,
+      "_type": "Sequence"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "post_processed": null,
+  "post_processing_size": null,
+  "size_in_bytes": 987630,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 0,
+      "num_examples": 0,
+      "dataset_name": "data"
+    },
+    "validation": {
+      "name": "validation",
+      "num_bytes": 0,
+      "num_examples": 0,
+      "dataset_name": "data"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 987630,
+      "num_examples": 1898,
+      "dataset_name": "data"
+    }
+  },
+  "supervised_keys": null,
+  "task_templates": null,
+  "version": {
+    "version_str": "1.0.0",
+    "description": null,
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}

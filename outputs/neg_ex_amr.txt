@@ -1,0 +1,62 @@
+# ::id bolt12_6455_6561.1 ::date 2012-12-02T07:39:29 ::annotator SDL-AMR-09 ::preferred
+# ::snt Without the people's support we will accomplish nothing; with the support of the people, we will be all-powerful.
+(c / contrast-01
+      :ARG1 (a / accomplish-01
+            :ARG0 (w / we)
+            :ARG1 (n / nothing)
+            :manner (s / support-01 :polarity -
+                  :ARG0 (p / person)
+                  :ARG1 w))
+      :ARG2 (p2 / powerful-02
+            :ARG1 w
+            :mod (a2 / all)
+            :manner (s2 / support-01
+                  :ARG0 p
+                  :ARG1 w)))
+
+# ::id bolt12_91455_5311.2 ::date 2012-12-07T14:09:22 ::annotator SDL-AMR-09 ::preferred
+# ::snt I'm just passing by
+(p / pass-by-17
+      :ARG0 (i / i)
+      :mod (j / just))
+
+# ::id bolt12_9145_5531.3 ::date 2012-12-07T07:58:40 ::annotator SDL-AMR-09 ::preferred
+# ::snt Sometimes a dinner party which seems very normal for us ordinary people may not be that simple for stars as we imagined.
+(p3 / possible-01
+      :ARG1 (s3 / simple-02 :polarity -
+            :ARG1 (p / party
+                  :ARG1-of (n / normal-02
+                        :degree (v / very))
+                  :mod (d / dinner)
+                  :ARG1-of (s / seem-01
+                        :ARG2 (w / we
+                              :mod (p2 / person
+                                    :mod (o / ordinary)))))
+            :prep-for (p4 / person
+                  :ARG1-of (s4 / star-01))
+            :degree (t / that)
+            :ARG1-of (r / resemble-01
+                  :ARG2 (i / imagine-01
+                        :ARG0 w)))
+      :frequency (s2 / sometimes))
+
+# ::id PROXY_NYT_ENG_20071115_0274.4 ::date 2013-08-05T00:52:01 ::snt-type body ::annotator SDL-AMR-09 ::preferred
+# ::snt The Nuclear Suppliers Group keeps data private and meets largely in secret.
+(a / and
+      :op1 (k / keep-02
+            :ARG0 (o / organization :wiki "Nuclear_Suppliers_Group" :name (n / name :op1 "Nuclear" :op2 "Suppliers" :op3 "Group"))
+            :ARG1 (p / private-02
+                  :ARG1 (d / data)))
+      :op2 (m / meet-03
+            :ARG0 o
+            :manner (s / secret
+                  :degree (l / large))))
+
+# ::id bolt12_6455_6562.5 ::date 2012-12-02T12:02:45 ::annotator SDL-AMR-09 ::preferred
+# ::snt Let the horses drink from the Pacific Ocean
+(l / let-01 :mode imperative
+      :ARG0 (y / you)
+      :ARG1 (d / drink-01
+            :ARG0 (h / horse)
+            :ARG2 (o / ocean :wiki "Pacific_Ocean"
+                  :name (n / name :op1 "Pacific" :op2 "Ocean"))))

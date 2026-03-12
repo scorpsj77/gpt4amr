@@ -1,0 +1,155 @@
+<think>
+Okay, let's tackle this. The user wants me to rephrase the sentence "Support the thread starter resolutely. I'll reply with a poem." using the given AMR structure. First, I need to understand the original sentence's structure.
+
+The AMR has two sentences. The first is about supporting the thread starter resolutely. The second is about replying with a poem. The user's examples show that they prefer concise, fluent paraphrases without changing meaning. 
+
+Looking at the positive examples, they often restructure the sentence order and use more direct phrasing. For instance, "Fleets bumping fishing boats" instead of "The fishing boats were bumped from the fleet." So maybe I can start with "Resolutely support the thread starter" to make it more active. 
+
+Then the second part: "I'll reply with a poem." The original uses "reply with," but in the examples, they sometimes use "reply by" or "reply with." However, the AMR specifies "ARG2 (p2 / poem)," so "reply with a poem" is correct. But maybe "reply with a poem" can be rephrased as "reply by writing a poem" but the user said not to add words. Wait, the instruction says not to add or remove words. So "reply with a poem" is okay. 
+
+Wait, the positive example for "Let us bury the approaching enemy!" became "let's bury the approaching enemies!" So pluralizing "enemy" to "enemies" is acceptable if the original allows. But in the original sentence, it's "enemy," so maybe keeping it as "enemy" is better. But the AMR for the second sentence has "reply-01" with "ARG2 (p2 / poem)" so "reply with a poem" is correct. 
+
+So the paraphrase would be "Resolutely support the thread starter. I'll reply with a poem." But checking the positive examples, sometimes they merge sentences. However, the original is two sentences, so keeping them separate is fine. 
+
+Wait, the user's first positive example had "Fleets bumping fishing boats. Little evil Japanese ghosts stirring up trouble and unrest. With hearts of thieves and arrogant form, they again show their wolfish appearance" which is three sentences. So splitting into two sentences is okay. 
+
+Another example: "Never go back to that time, our humiliating appearance when signing the treaties. China be strong, swords be sharp and knives be shining, let's bury the approaching enemies!" So they kept the structure. 
+
+So for the given sentence, the paraphrase should be "Resolutely support the thread starter. I'll reply with a poem." But maybe "Support the thread starter resolutely. I'll reply with a poem." is already correct. Wait, the original is "Support the thread starter resolutely." The AMR for snt1 is support-01 with ARG1 as the person who starts the thread, and manner resolute. So "Resolutely support the thread starter" is a more fluent version. 
+
+Yes, that's better. So the paraphrase would be "Resolutely support the thread starter. I'll reply with a poem." That's concise, maintains meaning, and follows the positive examples.
+</think>
+<think>
+Okay, let's tackle this. The user wants me to rephrase the sentence "Pledge to fight to the death to defend the Diaoyu Islands and related islands." using the given AMR structure. First, I need to understand the original sentence's structure and meaning.
+
+The AMR has a pledge-01 with ARG2 being a fight-01. The fight-01 has an ARG2 which is a defend-01. The defend-01's ARG1 is an 'and' connecting two islands: Diaoyu Islands and related islands. The degree is die-01, indicating fighting to the death.
+
+The goal is to rephrase this while keeping the meaning. The original example paraphrases like "Resolutely support the thread starter! I compose a poem in reply:" which uses more concise phrasing. So maybe I can make it more direct.
+
+Original: "Pledge to fight to the death to defend the Diaoyu Islands and related islands."
+
+Possible rephrases: "Pledge to fight unto death to defend the Diaoyu Islands and their related islands." But "unto" might be more formal. Alternatively, "Commit to fighting to the death to protect the Diaoyu Islands and associated isles." But the user said not to use synonyms. So "fight to the death" is okay, but "defend" can't be replaced. 
+
+Wait, the AMR has 'defend-01' with ARG1 as the islands. So the structure is pledge to fight (to the death) to defend the islands. Maybe rephrase the order: "Pledge to defend the Diaoyu Islands and related islands by fighting to the death." That keeps the same meaning. 
+
+Check if that's allowed. The original uses "fight to the death" as the manner of defending. So "by fighting to the death" could work. Also, "related islands" vs "their related islands" – maybe "their" is better. But the original doesn't have "their," so maybe not. 
+
+Alternatively, "Pledge to fight to the death in defense of the Diaoyu Islands and related islands." That uses "in defense of" instead of "to defend," but "defend" is a verb, so maybe "in defense of" is acceptable as a prepositional phrase. However, the user said not to replace words with synonyms. "In defense of" is a bit different. 
+
+Wait, the original is "fight to the death to defend." So the fight is done to achieve the defense. Maybe "Pledge to fight to the death, defending the Diaoyu Islands and related islands." But that changes the structure. 
+
+Looking at the positive examples, like "Fleets bumping fishing boats. Little evil Japanese ghosts stirring up trouble and unrest. With hearts of thieves and arrogant form, they again show their wolfish appearance" – they split into shorter phrases. So maybe breaking it into two parts. 
+
+But the original sentence is a single clause. Maybe "Pledge to fight to the death to defend the Diaoyu Islands and their related islands." Adding "their" might be okay if it's implied. But the AMR's ARG1 is "and" connecting the two islands, so maybe "Diaoyu Islands and related islands" is correct. 
+
+Alternatively, "Pledge to fight unto death to defend the Diaoyu Islands and the related islands." But "unto" is a synonym for "to," but maybe acceptable. However, the user's examples use "to" in the original. 
+
+Another approach: "Pledge to fight to the death in defense of the Diaoyu Islands and related islands." But again, "in defense of" vs "to defend." The original uses "to defend," so maybe "in defense of" is a synonym. But the user said not to replace words. 
+
+Wait, the user's instruction says: "Do not replace words with their synonyms." So "in defense of" might be considered a synonym. So maybe that's not allowed. 
+
+So the safest way is to keep "to defend" but restructure the sentence. Maybe "Pledge to fight to the death, defending the Diaoyu Islands and related islands." But that uses a gerund, which might be acceptable. 
+
+Alternatively, "Pledge to fight to the death to defend the Diaoyu Islands and the related islands." Adding "the" before "related islands" might make it clearer. 
+
+But the original doesn't have "the," but in the AMR, the islands are specified with names. So maybe "the Diaoyu Islands and related islands" is okay. 
+
+I think the correct paraphrase would be "Pledge to fight to the death to defend the Diaoyu Islands and related islands." But that's the same as the original. Wait, no, the user wants a rephrased version. 
+
+Wait, looking at the positive examples, like "Never go back to that time, our humiliating appearance when signing the treaties. China be strong, swords be sharp and knives be shining, let's bury the approaching enemies!" which rephrased the original sentence by changing the structure but keeping the meaning. 
+
+So maybe rephrase the sentence as "Pledge to fight to the death in defense of the Diaoyu Islands and related islands." Even though "in defense of" is a prepositional phrase, it's not a direct synonym but a different structure. 
+
+Alternatively, "Pledge to defend the Diaoyu Islands and related islands by fighting to the death." That's a different structure but same meaning. 
+
+I think that's acceptable. So the answer would be "Pledge to defend the Diaoyu Islands and related islands by fighting to the death."
+</think>
+<think>
+Okay, let's tackle this. The user wants me to rephrase the given sentence for better fluency without changing the meaning. The original sentence is: "The fishing boats were bumped from the fleet. The evil little Japanese ghosts stirred up trouble and unrest. They showed their wolfish appearance again, with a thief's heart and a form of arrogance."
+
+First, I need to look at the AMR structure to understand the components. The first sentence involves "bump-01" with fishing boats (ARG1) and fleet (ARG2). The second sentence has "stir-up-04" with evil little Japanese ghosts causing trouble and unrest. The third sentence is about showing appearance with wolfish, thief's heart, and arrogance.
+
+The positive examples show that paraphrasing can involve reordering clauses, splitting or merging, but not changing words. For instance, in the first example, "Never go back to that time when we appeared humiliated when we signed the treaty!" became "Never go back to that time, our humiliating appearance when signing the treaties." They moved the time clause and simplified "appeared humiliated" to "humiliating appearance."
+
+So, applying that here. The first sentence: "The fishing boats were bumped from the fleet." Maybe rephrase to "The fishing boats were removed from the fleet." But "bumped" might be more like "removed" or "pushed out." However, the user said not to replace words with synonyms. Wait, the instructions say not to replace words with synonyms. So "bumped" should stay as is. But maybe rephrase the structure. "The fishing boats were bumped from the fleet" could become "The fleet bumped the fishing boats" but that changes the meaning. Wait, no, the original is passive: "were bumped from the fleet." Maybe "The fishing boats were bumped out of the fleet" but "out of" is similar to "from." Alternatively, "The fishing boats were removed from the fleet" but "removed" is a synonym. Wait, the user said not to replace words with synonyms. So I can't use "removed." So maybe just rephrase the structure. "The fishing boats were bumped from the fleet" could be "The fleet bumped the fishing boats" but that's active voice, which might be more fluent. But the original is passive. Hmm, but the positive examples sometimes change voice. For example, "Support the thread starter resolutely. I'll reply with a poem." became "Resolutely support the thread starter! I compose a poem in reply:" which changes "I'll reply" to "I compose a poem in reply." But that's not a synonym, just a rephrasing. So maybe changing passive to active is okay if it improves fluency.
+
+But the original sentence is passive. Let me check the AMR: "b2 / bump-01 :ARG1 (b / boat :purpose (f / fish-01)) :ARG2 (f2 / fleet)". So the boats (ARG1) were bumped (bump-01) from the fleet (ARG2). So the structure is "boats were bumped from the fleet." To make it more fluent, maybe "The fishing boats were bumped out of the fleet" or "The fleet bumped the fishing boats." But the user's positive examples sometimes use active voice. For instance, "Support the thread starter resolutely. I'll reply with a poem." became "Resolutely support the thread starter! I compose a poem in reply:" which is active. So maybe changing to active is acceptable. However, the original is passive. But the user's instruction says to restructure sentences, change word order, split or merge clauses. So perhaps changing the voice is allowed as restructuring.
+
+But I need to make sure the meaning is the same. "Bumped from the fleet" vs. "bumped out of the fleet" – same meaning. Alternatively, "The fishing boats were removed from the fleet" but "removed" is a synonym. Wait, the user said not to replace words with synonyms. So I can't use "removed." So maybe keep "bumped" but rephrase the structure. "The fishing boats were bumped from the fleet" could be "The fleet bumped the fishing boats." But that's active voice. However, the original is passive. But the positive examples sometimes do that. For example, the first example's original is "Never go back to that time when we appeared humiliated when we signed the treaty!" and the paraphrase is "Never go back to that time, our humiliating appearance when signing the treaties." So they restructured the clauses, moved the time phrase, and simplified. So maybe similar here.
+
+So for the first sentence: "The fishing boats were bumped from the fleet." Maybe rephrase to "The fishing boats were bumped out of the fleet." But "out of" is similar to "from." Alternatively, "The fleet bumped the fishing boats." But that's active. However, the user's positive examples sometimes do that. For example, "Support the thread starter resolutely. I'll reply with a poem." became "Resolutely support the thread starter! I compose a poem in reply:" which is active. So maybe changing to active is allowed.
+
+But I need to check if that's acceptable. The user's instruction says "restructuring sentences, changing their word order, or splitting and merging clauses as needed." So changing passive to active is restructuring. So maybe that's okay.
+
+But let's look at the third sentence: "They showed their wolfish appearance again, with a thief's heart and a form of arrogance." The AMR has "show-01" with ARG0 "they," ARG1 "appearance" modified by "wolf," and with "and" connecting heart and form. The paraphrase in the positive examples sometimes reorders. For instance, "Let us bury the approaching enemy!" became "let's bury the approaching enemies!" So pluralizing. But in the original, it's singular. However, in the given sentence, the third sentence says "They showed their wolfish appearance again, with a thief's heart and a form of arrogance." So "their" refers to the ghosts. The paraphrase might rephrase "with a thief's heart and a form of arrogance" to "with a thief's heart and an arrogant form" but "form of arrogance" to "arrogant form" – but "form of arrogance" is a noun phrase, while "arrogant form" is an adjective. However, the user said not to replace words with synonyms. So "form of arrogance" can't be changed to "arrogant form." So maybe rephrase as "with a thief's heart and an arrogant form" but that's changing "form of arrogance" to "arrogant form," which is a synonym. Wait, "form of arrogance" is a noun phrase, "arrogant form" is an adjective + noun. So that's changing the structure but not the words. Wait, "form of arrogance" is "form" + "of arrogance," while "arrogant form" is "arrogant" + "form." So it's a different structure but using the same words. So maybe that's allowed.
+
+But the user's instruction says not to replace words with synonyms. So "arrogant" is not a synonym for "of arrogance," but it's a different structure. So that's acceptable.
+
+Putting it all together, the paraphrase would be:
+
+"The fishing boats were bumped from the fleet. The evil little Japanese ghosts stirred up trouble and unrest. They showed their wolfish appearance again, with a thief's heart and an arrogant form."
+
+But checking the original sentence: "with a thief's heart and a form of arrogance." The paraphrase changes "a form of arrogance" to "an arrogant form." That's restructuring the phrase, not replacing words. So that's allowed.
+
+Also, the first sentence: "The fishing boats were bumped from the fleet." Could be rephrased as "The fishing boats were bumped out of the fleet" but "out of" is similar to "from." Alternatively, "The fleet bumped the fishing boats." But the original is passive. However, the positive examples sometimes use active voice. For example, in the first example, the original is "Never go back to that time when we appeared humiliated when we signed the treaty!" and the paraphrase is "Never go back to that time, our humiliating appearance when signing the treaties." So they restructured the clauses but kept the passive structure. So maybe keeping passive is better here.
+
+So the first sentence: "The fishing boats were bumped from the fleet." Maybe rephrase to "The fishing boats were bumped from the fleet." But that's the same. Wait, maybe split or merge clauses. But there are three sentences. The original has three sentences. The AMR is multi-sentence. The paraphrase should keep the same structure.
+
+Looking at the positive examples, sometimes they split or merge. For example, the first example's original is one sentence, but the paraphrase is split into two. But in this case, the original is three sentences. The user's examples show that sometimes they split or merge, but here the original is three sentences. The paraphrase should maintain the same number of sentences or restructure as needed.
+
+So the paraphrase would be:
+
+"The fishing boats were bumped from the fleet. The evil little Japanese ghosts stirred up trouble and unrest. They showed their wolfish appearance again, with a thief's heart and an arrogant form."
+
+But check for fluency. "With a thief's heart and an arrogant form" is more fluent than "with a thief's heart and a form of arrogance." Also, "stirred up trouble and unrest" is correct. "Wolfish appearance" is correct. "Again" is at the end, but in the original it's "again" after "appearance." So the structure is okay.
+
+Another check: the original says "the evil little Japanese ghosts." The paraphrase keeps "evil little Japanese ghosts." The AMR has "ghost" with mod "country" (Japan), "little," and "evil." So the paraphrase correctly captures that.
+
+So the final paraphrase would be as above.
+</think>
+<think>
+Okay, let's tackle this. The user wants me to rephrase the given sentence to make it more fluent while keeping the meaning the same. The original sentence is: "Never go back to that time when we appeared humiliated when we signed the treaty! China is strong! Sword and knife shine! Let us bury the approaching enemy!"
+
+First, I need to look at the AMR structure to understand the components. The AMR has four sentences. The first is a command not to go back to a time when they were humiliated upon signing the treaty. The second states China's strength. The third mentions the sword and knife shining. The fourth is a command to bury the approaching enemy.
+
+The positive examples show that the paraphrase should maintain the same structure but rephrase for fluency. For instance, in the first example, "Fleets bumping fishing boats" is a more concise version. Also, the use of exclamation marks and imperative verbs is kept.
+
+Looking at the original sentence, "Never go back to that time when we appeared humiliated when we signed the treaty!" could be rephrased to "Never return to the time we were humiliated after signing the treaty!" which is more direct. The AMR's :polarity - in the first sentence indicates a negative, so "Never" is correct.
+
+Next, "China is strong!" is straightforward. The AMR for that is (s3 / strong-02 ...), so keeping "China is strong!" makes sense.
+
+"Sword and knife shine!" could be rephrased as "Swords and knives shine!" to make it more parallel, but the original uses "and" between them. However, in the positive examples, they sometimes merge clauses. Wait, the original says "Sword and knife shine!" which is a bit odd because "sword" and "knife" are singular. Maybe "Swords and knives shine!" is better, but the user might want to keep the original's wording. However, the AMR has (a / and :op1 (s4 / sword) :op2 (k / knife)), so maybe the original is correct. But in the positive examples, like "Fleets bumping fishing boats," they used plural. Hmm, but the user said not to add or remove words. So maybe keep "Sword and knife shine!" as is, but check if that's correct. Alternatively, maybe "Swords and knives shine!" is more natural, but since the user says not to change words, perhaps stick to the original.
+
+Finally, "Let us bury the approaching enemy!" could be rephrased as "Let us bury the approaching enemy!" which is already concise. But maybe "Let us bury the enemy approaching!" to make it more fluid. However, the AMR has :ARG1 (p / person :ARG0-of (h / have-rel-role-91 :ARG1 w2 :ARG2 (e / enemy)) :ARG1-of (a3 / approach-01)), so "approaching enemy" is correct. So "Let us bury the approaching enemy!" is okay.
+
+Looking at the positive examples, they often use exclamation marks and imperative verbs. So the paraphrase should maintain that. Also, the original uses "Sword and knife shine!" which might be better as "Swords and knives shine!" but again, the user says not to add or remove words. However, the original might have a typo. But since the user provided the sentence as is, I should follow it.
+
+Putting it all together: "Never return to the time we were humiliated after signing the treaty! China is strong! Sword and knife shine! Let us bury the approaching enemy!" But checking the AMR, the first sentence's :time (s2 / sign-02 ...), so "when we signed the treaty" becomes "after signing the treaty" which is more fluent.
+
+Another point: the original uses "that time when we appeared humiliated when we signed the treaty". The AMR's :time-of (a2 / appear-02 ... :time (s2 / sign-02 ...)). So "when we appeared humiliated when we signed the treaty" can be rephrased as "the time we were humiliated when we signed the treaty" or "the time we were humiliated after signing the treaty". The positive examples sometimes rephrase without changing meaning. So "Never return to the time we were humiliated after signing the treaty!" is better.
+
+Also, in the positive examples, they sometimes use "Let us" instead of "Let us" but that's the same. So the final paraphrase would be:
+
+"Never return to the time we were humiliated after signing the treaty! China is strong! Sword and knife shine! Let us bury the approaching enemy!"
+
+But wait, the original has "Never go back to that time when we appeared humiliated when we signed the treaty!" The AMR's :ARG2 (t2 / time :mod (t / that) :time-of (a2 / appear-02 ... :time (s2 / sign-02 ...)). So "that time when we appeared humiliated when we signed the treaty" becomes "the time we were humiliated when we signed the treaty". "Appeared humiliated" could be "were humiliated" for fluency. Also, "go back" to "return" is a synonym, but the user said not to replace words with synonyms. Wait, the user's instruction says: "Do not replace words with their synonyms." So "go back" to "return" is a synonym. Oh, that's a problem. The negative examples include replacing words with synonyms as errors. So I can't change "go back" to "return". So I need to keep "Never go back to that time when we were humiliated when we signed the treaty!" But that's a bit awkward. Alternatively, rephrase the structure without changing the words. Maybe "Never go back to that time when we were humiliated upon signing the treaty!" "Upon" instead of "when" to make it more fluent. But "when" is in the original. Alternatively, "Never go back to that time when we were humiliated at the time we signed the treaty!" But that's adding words. Wait, the user says no additions. So maybe "Never go back to that time when we were humiliated when we signed the treaty!" is acceptable, even if it's a bit redundant. Alternatively, "Never go back to that time when we were humiliated upon signing the treaty!" "Upon" is a synonym for "when", but the user said not to replace words with synonyms. So that's not allowed. Therefore, the original structure must be maintained in terms of words. So the paraphrase should keep "when we signed the treaty" as is. So the first part would be "Never go back to that time when we were humiliated when we signed the treaty!" But that's a bit repetitive. However, the user's instruction says not to change the meaning, so even if it's redundant, it's okay. So the final paraphrase would be:
+
+"Never go back to that time when we were humiliated when we signed the treaty! China is strong! Sword and knife shine! Let us bury the approaching enemy!"
+
+But checking the positive examples, they sometimes split or merge clauses. For instance, in the first example, "Fleets bumping fishing boats." So maybe "Never go back to that time when we were humiliated upon signing the treaty!" but "upon" is a synonym. Alternatively, "Never go back to that time when we were humiliated at the time of signing the treaty!" but that's adding "at the time of" which is not in the original. So no. Therefore, the correct paraphrase is as above, keeping the original words but restructuring for fluency. However, "when we were humiliated when we signed the treaty" is a bit redundant. Maybe rephrase to "Never go back to that time when we were humiliated upon signing the treaty!" but again, "upon" is a synonym. Since the user said not to replace words with synonyms, this is not allowed. So the answer must keep "when we signed the treaty" as is. Therefore, the final answer is as written.
+</think>
+<think>
+Okay, let's tackle this. The user wants me to rephrase "September 11, 2010" to make it more fluent while keeping the same meaning. The AMR structure shows it's a date entity with day, month, and year.
+
+First, I need to think about different ways to express the date. The original is in the format "Month Day, Year". Common alternatives include "Day Month Year" or using numbers. But since the AMR specifies the month as 9, which is September, maybe converting the month to a number could be an option. However, the user might prefer the written-out month. 
+
+Looking at the positive examples, they sometimes use numerical formats. For instance, "11 September 2010" is a standard variation. Another possibility is "September 11th, 2010" but the original doesn't have the "th" suffix. The user's examples didn't use ordinal indicators, so maybe stick to "11" without "th".
+
+Also, check if the AMR allows for any changes. The AMR here is (d / date-entity :day 11 :month 9 :year 2010). The paraphrase should maintain the same components. So, restructuring the order: day, month, year versus month, day, year. 
+
+In the positive examples, like "11 September 2010" is acceptable. The original is "September 11, 2010", so changing to "11 September 2010" would be a valid rephrasing. It's more concise and follows the day-month-year format, which is common in many regions. 
+
+I need to ensure no words are added or removed. The original has "September 11, 2010" – the paraphrase should be "11 September 2010". That's a straightforward reordering without changing any elements. 
+
+No synonyms are used here, just the order of the date components. The AMR structure is preserved, and the meaning remains the same. This should meet the user's requirements for fluency and accuracy.
+</think>

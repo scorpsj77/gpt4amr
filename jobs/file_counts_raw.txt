@@ -1,0 +1,6 @@
+   2684 /home/common/ACNLP/gpt4amr/amr2.0/data/amrs/split/test/amr-release-2.0-amrs-test-bolt.txt
+   1497 /home/common/ACNLP/gpt4amr/amr2.0/data/amrs/split/test/amr-release-2.0-amrs-test-consensus.txt
+   4617 /home/common/ACNLP/gpt4amr/amr2.0/data/amrs/split/test/amr-release-2.0-amrs-test-dfa.txt
+  15671 /home/common/ACNLP/gpt4amr/amr2.0/data/amrs/split/test/amr-release-2.0-amrs-test-proxy.txt
+   1653 /home/common/ACNLP/gpt4amr/amr2.0/data/amrs/split/test/amr-release-2.0-amrs-test-xinhua.txt
+  26122 total
